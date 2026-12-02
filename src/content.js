@@ -254,3 +254,21 @@ export const offer = {
   points: ['Diagnose first: I measure the manual work before proposing anything.', 'Build small: one workflow live in days, not a big-bang project.', 'Hand over running: alerts, a backup, a test, and a note on what breaks.'],
   cta: 'Start a conversation',
 }
+
+/* ---------- Goals (DRAFT for Humo to edit before it goes live) ---------- */
+export const goals = {
+  title: 'Where I am going, written down.',
+  lead: 'A public log of what I am aiming at and why, in the spirit of writing it down so I can be held to it. I update it as things change.',
+  items: [
+    { when: 'Now', t: 'Land the first paying Patterniaq clients', d: 'One local business at a time, starting with a Loom walkthrough of exactly what I would automate for them.', status: 'In progress' },
+    { when: 'Now', t: 'Build in public, every week', d: 'Share the real journey: wins, mistakes and what each build taught me, on LinkedIn.', status: 'In progress' },
+    { when: '2026 to 2028', t: 'Finish my metallurgical engineering degree', d: 'Second year at Tshwane University of Technology. Sleep, gym and a 60%+ grade target keep the rest of the plan standing.', status: 'In progress' },
+    { when: 'Next', t: 'Build my own systems for markets, with evidence first', d: 'Nothing gets money until it passes a written evidence bar. Ten of my own trading ideas have already died at that gate, which is the point of having one.', status: 'Researching' },
+    { when: 'Later', t: 'Bring automation into mining and metallurgy', d: 'Use the engineering degree and the automation craft together: plant knowledge, raw-materials deals and AI that respects how a plant actually runs.', status: 'Long term' },
+  ],
+  principles: [
+    { k: 'Verify before acting', v: 'Check the source, then trust it.' },
+    { k: 'High standards, no hype', v: 'Ship what holds up. Say so plainly when it does not.' },
+    { k: 'Value first', v: 'Money follows work that genuinely helps someone.' },
+  ],
+}

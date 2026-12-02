@@ -299,3 +299,12 @@ h2.sec { font-size: clamp(32px, 5.4vw, 54px); }
 .offer-art { width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); }
 @media (max-width: 900px) { .now-grid { grid-template-columns: 1fr 1fr; } .beats, .offer { grid-template-columns: 1fr; } .offer { padding: 22px; } }
 @media (max-width: 560px) { .now-grid { grid-template-columns: 1fr; } }
+
+/* ---------- goals ---------- */
+.goal-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.goal { display: grid; grid-template-columns: 130px 1fr auto; gap: 20px; align-items: start; padding: 24px 0; border-bottom: 1px solid var(--line); }
+.goal-when { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--hue, var(--amber)); padding-top: 6px; }
+.goal h3 { font-size: 22px; line-height: 1.2; margin-bottom: 4px; }
+.goal p { color: var(--mute); max-width: 620px; }
+.goal-status { font-family: 'JetBrains Mono', monospace; font-size: 11px; padding: 5px 10px; border: 1px solid var(--hue, var(--amber)); color: var(--hue, var(--amber)); border-radius: 999px; white-space: nowrap; }
+@media (max-width: 700px) { .goal { grid-template-columns: 1fr; gap: 8px; } .goal-status { justify-self: start; } }

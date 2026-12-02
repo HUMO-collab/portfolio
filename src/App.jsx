@@ -1,12 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
 import { CloneController, CloneCanvas } from './CloneStage'
-import { contact, hero, ticker, why, journey, projects, skills, soft, process, nowCards, manifesto, receipts, offer } from './content'
+import { contact, hero, ticker, why, journey, projects, skills, soft, process, nowCards, manifesto, receipts, offer, goals } from './content'
 
 const NAV = [
   ['now', 'What I am up to'],
   ['story', 'My story'],
   ['work', 'Selected work'],
   ['why', 'Approach'],
+  ['goals', 'Goals'],
 ]
 
 const projectOrder = ['futuredev', 'aios', 'linkedin', 'sites', 'mcad', 'research', 'invest']
@@ -361,6 +362,29 @@ export default function App() {
                   <h3 className="serif" style={{ fontSize: 22, margin: '6px 0' }}>{s.t}</h3>
                   <p style={{ color: 'var(--mute)', fontSize: 15 }}>{s.d}</p>
                 </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section id="goals" data-clone="Goals" data-hue="gold" data-tag="GOAL" data-turn="-20">
+          <div className="wrap">
+            <Head eyebrow="Goals" title={goals.title} lead={goals.lead} />
+            <ol className="goal-list">
+              {goals.items.map((g, i) => (
+                <li className="goal reveal" key={g.t} style={{ '--d': i * 0.06 + 's' }}>
+                  <div className="goal-when">{g.when}</div>
+                  <div>
+                    <h3 className="serif">{g.t}</h3>
+                    <p>{g.d}</p>
+                  </div>
+                  <span className="goal-status">{g.status}</span>
+                </li>
+              ))}
+            </ol>
+            <div className="beats" style={{ marginTop: 28 }}>
+              {goals.principles.map((b) => (
+                <div className="beat reveal" key={b.k}><h3 className="serif">{b.k}</h3><p>{b.v}</p></div>
               ))}
             </div>
           </div>
