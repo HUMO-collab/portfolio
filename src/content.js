@@ -221,3 +221,36 @@ export const process = [
 ]
 
 
+
+/* ---------- v2: "where to find me" layer (every item is a real link or a stated fact) ---------- */
+export const nowCards = [
+  { tag: 'Company', t: 'Patterniaq', d: 'My AI automation company. Right now I am sending Loom walkthroughs to local businesses and building client automations.', href: 'https://pattern-ai-q.com', cta: 'pattern-ai-q.com' },
+  { tag: 'This site', t: 'A scroll-driven 3D clone of me', d: 'The figure beside the page changes its tag as you scroll. Built end to end with Claude and Higgsfield.', href: '#story', cta: 'Start scrolling' },
+  { tag: 'Public build log', t: 'LinkedIn', d: 'Sharing the founder-while-at-varsity journey and what each build taught me.', href: contact.linkedin, cta: 'Follow along' },
+  { tag: 'Code', t: 'GitHub', d: 'The repos behind the work on this page, including this site.', href: contact.github, cta: 'See the repos' },
+]
+
+export const manifesto = {
+  title: 'I did not start as a developer.',
+  lead: 'I started by selling sweets at school. Everything since has been the same habit: notice the gap, learn what is missing, build the thing.',
+  beats: [
+    { k: 'Not from a tech background', v: 'I study metallurgical engineering at Tshwane University of Technology. Software is something I chose to learn.' },
+    { k: 'Taught by building', v: 'I set up my own VPS from YouTube tutorials, then built my own agent. Patterniaq came from that.' },
+    { k: 'Measured, not claimed', v: 'Engineering taught me to report what the evidence shows, including when my own ideas failed.' },
+  ],
+}
+
+export const receipts = [
+  { src: '/build-n8n.jpg', alt: 'An n8n workflow canvas', cap: 'n8n workflows' },
+  { src: '/build-terminal.jpg', alt: 'Terminal running Claude Code', cap: 'Claude Code sessions' },
+  { src: '/li-cover.jpg', alt: 'LinkedIn cover design', cap: 'LinkedIn build log' },
+  { src: '/ff-pack.jpg', alt: 'FootFusion creative pack', cap: 'Creative packs' },
+  { src: '/li-delivery.jpg', alt: 'LinkedIn delivery system', cap: 'Delivery system' },
+]
+
+export const offer = {
+  tag: 'Work with me',
+  title: 'Find the loop your team repeats by hand. Replace it with something that runs.',
+  points: ['Diagnose first: I measure the manual work before proposing anything.', 'Build small: one workflow live in days, not a big-bang project.', 'Hand over running: alerts, a backup, a test, and a note on what breaks.'],
+  cta: 'Start a conversation',
+}

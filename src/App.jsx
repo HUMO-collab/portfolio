@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 import { CloneController, CloneCanvas } from './CloneStage'
-import { contact, hero, ticker, why, journey, projects, skills, soft, process } from './content'
+import { contact, hero, ticker, why, journey, projects, skills, soft, process, nowCards, manifesto, receipts, offer } from './content'
 
 const NAV = [
+  ['now', 'What I am up to'],
   ['story', 'My story'],
   ['work', 'Selected work'],
   ['why', 'Approach'],
-  ['contact', 'Contact'],
 ]
 
 const projectOrder = ['futuredev', 'aios', 'linkedin', 'sites', 'mcad', 'research', 'invest']
@@ -134,7 +134,7 @@ export default function App() {
           <button className="burger" aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? '✕' : '☰'}</button>
           <nav className={'links' + (open ? ' open' : '')}>
             {NAV.map(([id, l]) => <a key={id} href={'#' + id} onClick={() => setOpen(false)}>{l}</a>)}
-            <a className="btn primary" href="#contact" onClick={() => setOpen(false)} style={{ padding: '9px 18px' }}>Get in touch</a>
+            <a className="btn primary" href="#contact" onClick={() => setOpen(false)} style={{ padding: '9px 18px' }}>Work with me</a>
           </nav>
         </div>
       </header>
@@ -181,6 +181,44 @@ export default function App() {
             {[...ticker, ...ticker].map((t, i) => <span key={i}>{t}<i /></span>)}
           </div>
         </div>
+
+        <section id="now" data-clone="What I am up to" data-hue="teal" data-tag="NOW" data-turn="-16">
+          <div className="wrap">
+            <Head eyebrow="What I am up to" title="Building in public. Here is where to find me." lead="Four places the work lives right now." />
+            <div className="now-grid">
+              {nowCards.map((c, i) => (
+                <a className="now-card reveal" key={c.t} href={c.href} style={{ '--d': i * 0.07 + 's' }} {...(c.href.startsWith('http') ? { target: '_blank', rel: 'noreferrer' } : {})}>
+                  <span className="eyebrow">{c.tag}</span>
+                  <h3 className="serif">{c.t}</h3>
+                  <p>{c.d}</p>
+                  <span className="now-cta">{c.cta} →</span>
+                </a>
+              ))}
+            </div>
+            <div className="built-with reveal">
+              <span className="eyebrow">Built with</span>
+              <div className="chips">{[...ticker, 'Higgsfield'].map((t) => <span className="chip" key={t}>{t}</span>)}</div>
+            </div>
+          </div>
+        </section>
+
+        <section id="manifesto" data-clone="Not from tech" data-hue="gold" data-tag="ME" data-turn="14">
+          <div className="wrap">
+            <div className="manifesto reveal">
+              <h2 className="sec">{manifesto.title}</h2>
+              <p className="lead">{manifesto.lead}</p>
+            </div>
+            <div className="beats">
+              {manifesto.beats.map((b, i) => (
+                <div className="beat reveal" key={b.k} style={{ '--d': i * 0.08 + 's' }}>
+                  <div className="eyebrow">{String(i + 1).padStart(2, '0')}</div>
+                  <h3 className="serif">{b.k}</h3>
+                  <p>{b.v}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
 
         <section id="story" style={{ background: 'var(--bg2)' }}>
           <div className="wrap">
@@ -248,6 +286,31 @@ export default function App() {
                 </div>
               </article>
             ))}
+          </div>
+        </section>
+
+        <section id="receipts" style={{ background: 'var(--bg2)' }} data-clone="Receipts" data-hue="gold" data-tag="RCP" data-turn="-30">
+          <div className="wrap">
+            <Head eyebrow="Receipts" title="Same habit, every room." lead="Screens from real builds: workflows, terminals and the systems that run them." />
+          </div>
+          <div className="strip reveal">
+            {receipts.map((r) => (
+              <figure key={r.src}><img src={r.src} alt={r.alt} loading="lazy" /><figcaption>{r.cap}</figcaption></figure>
+            ))}
+          </div>
+        </section>
+
+        <section id="offer" data-clone="Work with me" data-hue="ember" data-tag="HIRE" data-turn="28">
+          <div className="wrap">
+            <div className="offer reveal">
+              <div className="offer-copy">
+                <div className="eyebrow">{offer.tag}</div>
+                <h2 className="sec">{offer.title}</h2>
+                <ul>{offer.points.map((p) => <li key={p}>{p}</li>)}</ul>
+                <a className="btn primary shine" href={'mailto:' + contact.email + '?subject=Patterniaq%20enquiry'}>{offer.cta} →</a>
+              </div>
+              <img className="offer-art" src="/offer-os.webp" alt="Abstract ember-coloured circuit map" loading="lazy" width="1280" height="720" />
+            </div>
           </div>
         </section>
 
