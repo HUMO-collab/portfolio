@@ -62,7 +62,7 @@ export function CloneController() {
     run()
     window.addEventListener('scroll', onScroll, { passive: true })
     window.addEventListener('resize', onScroll)
-    return () => { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll) }
+    return () => { window.removeEventListener('scroll', onScroll); window.removeEventListener('resize', onScroll); document.documentElement.classList.remove('dock-on') }
   }, [])
   return null
 }

@@ -11,12 +11,12 @@ export const contact = {
 export const hero = {
   kicker: 'Pretoria, South Africa · open to remote collaboration',
   title: ['From the shop floor', 'to systems that', 'keep working.'],
-  sub: 'I’m Lehumo “Humo” Manala: a metallurgical engineering student and the founder of Patterniaq. I build practical AI and automation systems for the repetitive work that slows growing businesses down.',
+  sub: 'I’m Lehumo “Humo” Manala, 21: a metallurgical engineering student and the founder of Patterniaq. I build AI and automation systems that answer every enquiry in under 60 seconds and keep running after I hand them over.',
   stats: [
-    { n: '26', l: 'client tickets migrated and checked field by field' },
-    { n: '6', l: 'core workflows in my own operating system' },
-    { n: '68', l: 'passing tests for my CAD automation tool' },
-    { n: '1', l: 'rule: report what the evidence actually shows' },
+    { n: '100', l: 'workflows registered, 51 live', to: '/system#workflows' },
+    { n: '3800+', l: 'ops events logged since July', to: '/system#events' },
+    { n: '32', l: 'LinkedIn posts published', to: '/writing' },
+    { n: '130+', l: 'tenants on a live client system', to: '/system#client' },
   ],
 }
 
@@ -224,8 +224,8 @@ export const process = [
 
 /* ---------- v2: "where to find me" layer (every item is a real link or a stated fact) ---------- */
 export const nowCards = [
-  { tag: 'Company', t: 'Patterniaq', d: 'My AI automation company. Right now I am sending Loom walkthroughs to local businesses and building client automations.', href: 'https://pattern-ai-q.com', cta: 'pattern-ai-q.com' },
-  { tag: 'This site', t: 'A scroll-driven 3D clone of me', d: 'The figure beside the page changes its tag as you scroll. Built end to end with Claude and Higgsfield.', href: '#story', cta: 'Start scrolling' },
+  { tag: 'Company', t: 'Patterniaq', d: 'My AI automation company. Right now I am sending Loom walkthroughs to local businesses and building client automations.', href: 'https://www.pattern-ai-q.com', cta: 'pattern-ai-q.com' },
+  { tag: 'This site', t: 'A scroll-driven 3D clone of me', d: 'The figure beside the page changes its tag as you scroll. Built end to end with Claude and Higgsfield.', href: '/system#site', cta: 'How it was made' },
   { tag: 'Public build log', t: 'LinkedIn', d: 'Sharing the founder-while-at-varsity journey and what each build taught me.', href: contact.linkedin, cta: 'Follow along' },
   { tag: 'Code', t: 'GitHub', d: 'The repos behind the work on this page, including this site.', href: contact.github, cta: 'See the repos' },
 ]
@@ -260,15 +260,72 @@ export const goals = {
   title: 'Where I am going, written down.',
   lead: 'A public log of what I am aiming at and why, in the spirit of writing it down so I can be held to it. I update it as things change.',
   items: [
-    { when: 'Now', t: 'Land the first paying Patterniaq clients', d: 'One local business at a time, starting with a Loom walkthrough of exactly what I would automate for them.', status: 'In progress' },
-    { when: 'Now', t: 'Build in public, every week', d: 'Share the real journey: wins, mistakes and what each build taught me, on LinkedIn.', status: 'In progress' },
-    { when: '2026 to 2028', t: 'Finish my metallurgical engineering degree', d: 'Second year at Tshwane University of Technology. Sleep, gym and a 60%+ grade target keep the rest of the plan standing.', status: 'In progress' },
-    { when: 'Next', t: 'Build my own systems for markets, with evidence first', d: 'Nothing gets money until it passes a written evidence bar. Ten of my own trading ideas have already died at that gate, which is the point of having one.', status: 'Researching' },
-    { when: 'Later', t: 'Bring automation into mining and metallurgy', d: 'Use the engineering degree and the automation craft together: plant knowledge, raw-materials deals and AI that respects how a plant actually runs.', status: 'Long term' },
+    { when: 'Now', t: 'Land the first paying Patterniaq clients', d: 'One local business at a time, starting with a Loom walkthrough of exactly what I would automate for them.', status: 'In progress', to: '/hire' },
+    { when: 'Now', t: 'Build in public, every week', d: 'Share the real journey: wins, mistakes and what each build taught me, on LinkedIn.', status: 'In progress', to: '/writing' },
+    { when: '2026 to 2028', t: 'Finish my metallurgical engineering degree', d: 'Second year at Tshwane University of Technology. Sleep, gym and a 60%+ grade target keep the rest of the plan standing.', status: 'In progress', to: '/story#j5' },
+    { when: 'Next', t: 'Build my own systems for markets, with evidence first', d: 'Nothing gets money until it passes a written evidence bar. Ten of my own trading ideas have already died at that gate, which is the point of having one.', status: 'Researching', to: '/work/invest' },
+    { when: 'Later', t: 'Bring automation into mining and metallurgy', d: 'Use the engineering degree and the automation craft together: plant knowledge, raw-materials deals and AI that respects how a plant actually runs.', status: 'Long term', to: '/work/research' },
   ],
   principles: [
     { k: 'Verify before acting', v: 'Check the source, then trust it.' },
     { k: 'High standards, no hype', v: 'Ship what holds up. Say so plainly when it does not.' },
     { k: 'Value first', v: 'Money follows work that genuinely helps someone.' },
   ],
+}
+
+/* ======================================================================
+   v3: facts collected 2 Dec 2026 from my own systems (Supabase registry, ops log,
+   content table) and my public Patterniaq site. Counts are aggregates only:
+   no client names, no personal data, no money figures.
+   ====================================================================== */
+export const asOf = '2 December 2026'
+
+export const systemStats = [
+  { id: 'workflows', n: '100', l: 'automation workflows registered, 51 of them live', d: 'Every n8n workflow I run is logged in a registry with its purpose, owner agent and status, across client, lead-intake, content, sales and ops work.' },
+  { id: 'events', n: '3,800+', l: 'operations events logged since 11 July', d: 'My own ops log records what each workflow did and when, so failures are visible instead of silent.' },
+  { id: 'autopilot', n: '74', l: 'autopilot review cycles since 16 July', d: 'A scheduled cycle checks each department of the business, dispatches work and writes a summary.' },
+  { id: 'posts', n: '32', l: 'LinkedIn posts published from my content system', d: 'Drafted, reviewed and tracked in one table, from idea to posted.' },
+]
+
+export const systemMore = [
+  { k: '9', v: 'written SOPs', d: 'Client lifecycle, building an automation, building a dashboard, security, WhatsApp intake, LinkedIn content, Loom outreach, pricing and quoting, internal rhythm.' },
+  { k: '12', v: 'named agent roles', d: 'Each agent has a role, tools, triggers and someone it reports to.' },
+  { k: '195', v: 'knowledge documents', d: 'Playbooks, strategy, research, templates and status notes, searchable in one database.' },
+  { k: '43', v: 'tracked credentials', d: 'Every integration credential is registered with what it unlocks, how it expires and what breaks if it fails. Secrets are never stored in the registry.' },
+]
+
+export const liveClient = [
+  { k: '130+', v: 'tenants registered' },
+  { k: '17', v: 'managed complexes' },
+  { k: '60+', v: 'maintenance tickets tracked' },
+  { k: '6,000+', v: 'WhatsApp messages synced' },
+]
+
+export const posts = [
+  { d: '2026-11-25', t: 'My first client was me', u: 'https://www.linkedin.com/feed/update/urn:li:ugcPost:7531340876124532737/', tag: 'Story' },
+  { d: '2026-11-08', t: 'The maintenance requests worth reviewing are the ones that took the most chasing', u: 'https://www.linkedin.com/feed/update/urn:li:share:7525210529968054272/', tag: 'Operations' },
+  { d: '2026-11-07', t: 'I did not start it mainly for money', u: 'https://www.linkedin.com/feed/update/urn:li:activity:7524824231675908096/', tag: 'Story' },
+  { d: '2026-11-07', t: 'A closed maintenance ticket is not the same as a tenant who trusts the resolution', u: 'https://www.linkedin.com/feed/update/urn:li:share:7524727346030096384/', tag: 'Operations' },
+  { d: '2026-11-06', t: 'A fast bot should know when to hand the problem to a person', u: 'https://www.linkedin.com/feed/update/urn:li:share:7524485764605472768/', tag: 'Automation' },
+  { d: '2026-11-04', t: 'A ticket with a name beside it can still be losing a lease', u: 'https://www.linkedin.com/feed/update/urn:li:share:7523677605791903744/', tag: 'Operations' },
+  { d: '2026-11-03', t: '“Any update?” usually means the tenant cannot see what happens next', u: 'https://www.linkedin.com/feed/update/urn:li:share:7523277791723753473/', tag: 'Operations' },
+  { d: '2026-11-02', t: 'A shift handover should make the next action obvious', u: 'https://www.linkedin.com/feed/update/urn:li:share:7523036201436471296/', tag: 'Operations' },
+]
+
+export const services = [
+  { t: 'The AI Follow-Up System', d: 'Every enquiry on WhatsApp, email, SMS and web forms answered in under 60 seconds, followed up for 7 days, logged and tracked. Where most clients start.', u: 'https://www.pattern-ai-q.com/follow-up-system' },
+  { t: 'The Blueprint', d: 'A paid diagnostic: your workflow mapped, the highest-return fixes ranked, and a fixed-price plan for what to build next.', u: 'https://www.pattern-ai-q.com/blueprint' },
+  { t: 'AI Admin Stack', d: 'Back-office automation: bookings, proposals, invoicing, post-meeting summaries and weekly reporting.', u: 'https://www.pattern-ai-q.com/ai-admin-stack' },
+  { t: 'AIOS', d: 'A custom operating system around the whole operation: one source of truth, automations across teams and a live dashboard. Scoped on a discovery call.', u: 'https://www.pattern-ai-q.com/aios' },
+]
+
+export const facts = {
+  age: 21,
+  based: 'Pretoria, South Africa',
+  study: 'BEngTech Metallurgical Engineering, Tshwane University of Technology (expected 2028)',
+  markets: 'South Africa, UAE, United Kingdom, United States',
+  stack: 'n8n, Supabase, React, Claude API, WhatsApp Business API, Fireflies on a self-hosted VPS, GitHub and Vercel',
+  whatsapp: 'https://wa.me/27752074400?text=Hi%20Humo%2C%20I%20found%20you%20through%20your%20portfolio',
+  company: 'https://www.pattern-ai-q.com',
+  companyLinkedin: 'https://www.linkedin.com/company/pattern-ai-q/',
 }
