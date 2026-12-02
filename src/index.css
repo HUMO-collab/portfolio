@@ -205,3 +205,70 @@ footer { padding: 36px 0 56px; color: var(--mute); font-size: 13px; border-top: 
 }
 
 
+/* ---------- clone stage (M1) ---------- */
+.portrait.clone-p { aspect-ratio: 480 / 890; height: min(76vh, 640px); width: auto; max-width: 100%; margin: 0 auto; background: transparent; border: 0; overflow: visible; animation: none; translate: none; }
+.portrait.clone-p::after { display: none; }
+.portrait.clone-p .clone-poster { filter: none; animation: none; object-fit: contain; object-position: 50% 50%; position: absolute; inset: 0; }
+.portrait.clone-p .badge { left: 50%; transform: translateX(-50%); width: max-content; max-width: 100%; text-align: center; bottom: -6px; }
+.clone-hero { position: absolute; inset: 0; }
+.clone-hero canvas, .clone-dock canvas { width: 100%; height: 100%; display: block; }
+.fh-plate { position: absolute; left: 50%; top: 10%; padding: .12em .45em; border-radius: .3em; background: rgba(255,106,31,.94); color: #0b0a09; font: 700 10px/1.2 ui-monospace, Menlo, Consolas, monospace; letter-spacing: .05em; white-space: nowrap; box-shadow: 0 0 14px rgba(255,106,31,.55); transform: translate(-50%,-50%); pointer-events: none; will-change: transform; }
+.dock { position: fixed; z-index: 30; right: 20px; bottom: 20px; width: clamp(150px, 19vw, 280px); aspect-ratio: 1; opacity: 0; transform: translateY(14px); transition: opacity .4s, transform .4s; pointer-events: none; }
+.dock-on .dock { opacity: 1; transform: none; }
+.clone-dock { position: relative; width: 100%; height: 100%; border-radius: 20px; overflow: hidden; border: 1px solid var(--line); background: var(--bg2); box-shadow: 0 12px 40px rgba(0,0,0,.35); }
+.clone-call { position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 10px 9px; font-size: 12px; font-weight: 600; text-align: center; color: #fff; background: linear-gradient(0deg, rgba(11,10,9,.9), transparent); }
+@media (max-width: 700px) { .dock { right: 10px; bottom: 10px; width: 150px; } }
+@media (prefers-reduced-motion: reduce) { .dock { transition: none; } }
+/* ---------- design pass: palette, stage, colour coding ---------- */
+:root {
+  --bg: #0c0b0a; --bg2: #131110; --card: #181513; --line: #2b2521;
+  --text: #f3ede5; --mute: #a99f94;
+  --amber: #ff8a2b; --ember: #ff5a1f; --gold: #ffc56b; --teal: #3fd6b8;
+  --hue: var(--ember); --on-hue: #120a04;
+  --shadow: 0 18px 44px -28px rgba(0,0,0,.8);
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #fbf8f3; --bg2: #f3ece1; --card: #fffefb; --line: #e6dccd;
+    --text: #1c1814; --mute: #6a6157;
+    --amber: #c2570a; --ember: #d9480f; --gold: #b45309; --teal: #0f766e;
+    --on-hue: #ffffff; --shadow: 0 18px 40px -26px rgba(60,40,20,.35);
+  }
+  .glow.g-a { opacity: .16; } .glow.g-b { opacity: .1; }
+}
+#story { --amber: var(--gold); }
+#work { --amber: var(--teal); }
+#work .proj li::before { background: linear-gradient(135deg, var(--teal), var(--gold)); }
+#work .chip { border-color: color-mix(in srgb, var(--teal) 35%, var(--line)); }
+.eyebrow { display: inline-flex; align-items: center; gap: 10px; }
+.eyebrow::before { content: ''; width: 22px; height: 2px; background: currentColor; opacity: .7; border-radius: 2px; }
+h2.sec { font-size: clamp(32px, 5.4vw, 54px); }
+.card { box-shadow: var(--shadow); border-radius: 22px; }
+.card:hover { border-color: var(--amber); }
+.card .num, .step .num { font-family: 'JetBrains Mono', monospace; color: var(--amber); font-size: 13px; letter-spacing: .1em; }
+.stat { border-top-color: var(--hue); }
+.btn.primary { background: linear-gradient(135deg, var(--amber), var(--ember)); color: #fff; text-shadow: 0 1px 0 rgba(0,0,0,.18); }
+.links a.btn.primary { color: #fff; }
+#progress { background: linear-gradient(90deg, var(--gold), var(--hue)); }
+.nav { border-bottom-color: color-mix(in srgb, var(--hue) 30%, var(--line)); transition: border-color .4s; }
+.proj { position: relative; padding-top: 60px; }
+.proj::before { content: attr(data-tag); position: absolute; top: 24px; left: 0; font: 700 11px/1 'JetBrains Mono', monospace; letter-spacing: .1em; padding: 6px 10px; border-radius: 6px; background: var(--hue); color: var(--on-hue); }
+.tl-item .eyebrow { color: var(--gold); }
+.tl-dot { box-shadow: 0 0 0 4px color-mix(in srgb, var(--gold) 22%, transparent); }
+/* clone stage: dissolve the studio backdrop into the page */
+.portrait.clone-p::before { content: ''; position: absolute; inset: -6% -40% 4% -40%; background: radial-gradient(ellipse 46% 50% at 50% 42%, color-mix(in srgb, var(--hue) 34%, transparent), transparent 70%); filter: blur(10px); pointer-events: none; transition: background .5s; }
+.portrait.clone-p .clone-poster, .clone-hero canvas { -webkit-mask-image: radial-gradient(ellipse 52% 54% at 50% 48%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 52% 54% at 50% 48%, #000 62%, transparent 100%); }
+.portrait.clone-p::after { display: block; content: ''; position: absolute; top: auto; inset-inline: 16%; bottom: 3%; height: 6%; background: radial-gradient(ellipse at center, rgba(0,0,0,.4), transparent 70%); filter: blur(6px); z-index: 0; }
+.portrait.clone-p .badge { background: color-mix(in srgb, var(--bg) 88%, transparent); border-color: color-mix(in srgb, var(--hue) 40%, var(--line)); color: var(--text); }
+.badge b { color: var(--amber); }
+.fh-plate { background: var(--hue); color: var(--on-hue); box-shadow: 0 0 14px color-mix(in srgb, var(--hue) 60%, transparent); transition: background .4s; }
+.clone-dock { border-color: color-mix(in srgb, var(--hue) 55%, var(--line)); box-shadow: 0 0 0 3px color-mix(in srgb, var(--hue) 16%, transparent), 0 16px 44px rgba(0,0,0,.4); transition: border-color .4s, box-shadow .4s; }
+.clone-call { font-size: 12.5px; padding-top: 28px; background: linear-gradient(0deg, rgba(11,10,9,.94), rgba(11,10,9,.6) 55%, transparent); }
+.clone-call::before { content: ''; display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 7px; background: var(--hue); vertical-align: 1px; }
+@media (max-width: 700px) { .dock { width: 132px; right: 8px; bottom: 8px; } .clone-call { font-size: 11px; padding: 20px 6px 7px; } }
+/* cutout frames: no mask needed, themed stage instead */
+.portrait.clone-p .clone-poster, .clone-hero canvas { -webkit-mask-image: none; mask-image: none; }
+.portrait.clone-p .clone-poster { filter: drop-shadow(0 18px 24px rgba(0,0,0,.35)); }
+.clone-hero canvas { filter: drop-shadow(0 18px 24px rgba(0,0,0,.35)); }
+.clone-dock { background: radial-gradient(ellipse 70% 60% at 50% 38%, color-mix(in srgb, var(--hue) 30%, var(--card)), var(--card) 78%); }
+.clone-dock canvas { filter: drop-shadow(0 8px 14px rgba(0,0,0,.35)); }

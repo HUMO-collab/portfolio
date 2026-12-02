@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { CloneController, CloneCanvas } from './CloneStage'
 import { contact, hero, ticker, why, journey, projects, skills, soft, process } from './content'
 
 const NAV = [
@@ -124,6 +125,8 @@ export default function App() {
   return (
     <>
       <div id="progress" aria-hidden="true" />
+      <CloneController />
+      <aside className="dock" aria-hidden="true"><CloneCanvas variant="dock" /></aside>
       <a className="skip-link" href="#story">Skip to my story</a>
       <header className="nav">
         <div className="wrap row">
@@ -155,9 +158,10 @@ export default function App() {
                   <a className="btn" href="#work">Explore the work</a>
                 </div>
               </div>
-              <div className="portrait-wrap fade-up" style={{ '--d': '0.5s' }}>
-                <div className="portrait" id="portrait">
-                  <img src="/humo.jpg" alt="Lehumo Manala" width="1280" height="1120" fetchpriority="high" />
+              <div className="portrait-wrap fade-up" style={{ '--d': '0.5s' }} data-clone="Lehumo Manala" data-hue="ember" data-tag="HUMO" data-turn="0">
+                <div className="portrait clone-p" id="portrait">
+                  <img className="clone-poster" src="/clone/f27.webp" alt="Lehumo Manala, 3D clone" width="480" height="890" fetchpriority="high" />
+                  <CloneCanvas variant="hero" />
                   <div className="badge"><b>Lehumo “Humo” Manala</b><br />Engineering student · Founder, Patterniaq</div>
                 </div>
               </div>
@@ -197,7 +201,7 @@ export default function App() {
             <div className="timeline" id="tl">
               <div className="tl-line" />
               {journey.map((j, i) => (
-                <div className="tl-item reveal" key={j.role} style={{ '--d': '0.05s' }}>
+                <div className="tl-item reveal" key={j.role} style={{ '--d': '0.05s' }} data-clone={j.role} data-hue="gold" data-tag={String(i + 1).padStart(2, '0')} data-turn={-40 + i * 16}>
                   <div className="tl-dot" />
                   <div className="eyebrow">{String(i + 1).padStart(2, '0')} · {j.when}</div>
                   <h3 className="serif">{j.role}</h3>
@@ -212,8 +216,8 @@ export default function App() {
         <section id="work">
           <div className="wrap">
             <Head eyebrow="02 / Selected work" title="The work behind the story." lead="Client delivery, internal systems and experiments. I show the method and the result, including what did not work." />
-            {orderedProjects.map((p) => (
-              <article className="proj reveal" key={p.id}>
+            {orderedProjects.map((p, pi) => (
+              <article className="proj reveal" key={p.id} data-clone={p.title} data-hue="teal" data-tag={'P' + (pi + 1)} data-turn={40 - pi * 13}>
                 <div>
                   <div className="eyebrow">{p.tag}</div>
                   <h3>{p.title}</h3>
@@ -247,7 +251,7 @@ export default function App() {
           </div>
         </section>
 
-        <section id="why">
+        <section id="why" data-clone="Why me" data-hue="ember" data-tag="WHY" data-turn="22">
           <div className="wrap">
             <Head eyebrow="03 / How I work" title="Build with care. Prove what works." lead="My engineering training shows up in the way I diagnose, test and hand over software." />
             <div className="grid g2">
@@ -262,7 +266,7 @@ export default function App() {
           </div>
         </section>
 
-        <section id="skills" style={{ background: 'var(--bg2)' }}>
+        <section id="skills" style={{ background: 'var(--bg2)' }} data-clone="Skills" data-hue="ember" data-tag="SKL" data-turn="-24">
           <div className="wrap">
             <Head eyebrow="04 / Capabilities" title="Tools I use, and the habits that make them useful." />
             <div className="grid g3" style={{ marginBottom: 44 }}>
@@ -284,7 +288,7 @@ export default function App() {
           </div>
         </section>
 
-        <section id="process">
+        <section id="process" data-clone="How we work" data-hue="gold" data-tag="PRC" data-turn="24">
           <div className="wrap">
             <Head eyebrow="05 / Working together" title="Diagnose first. Build small. Hand over running." />
             <div className="grid g4">
@@ -299,7 +303,7 @@ export default function App() {
           </div>
         </section>
 
-        <section id="contact" style={{ paddingTop: 24 }}>
+        <section id="contact" style={{ paddingTop: 24 }} data-clone="Let's talk" data-hue="ember" data-tag="HI" data-turn="0">
           <div className="wrap">
             <div className="contact-box reveal">
               <div className="glow" style={{ width: 380, height: 380, background: '#ff6a1f', top: -180, left: '35%', opacity: 0.25 }} />
