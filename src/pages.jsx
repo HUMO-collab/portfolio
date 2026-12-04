@@ -1,6 +1,6 @@
 import { Link } from './router'
 import { Head } from './ui'
-import { contact, journey, projects, goals, manifesto, posts, services, systemStats, systemMore, liveClient, facts, asOf, process as steps, skills, ticker } from './content'
+import { contact, journey, projects, goals, manifesto, posts, services, systemStats, systemMore, liveClient, facts, asOf, process as steps, skills, ticker, film } from './content'
 
 const projectOrder = ['futuredev', 'aios', 'linkedin', 'sites', 'mcad', 'research', 'invest']
 export const orderedProjects = [...projects].sort((a, b) => projectOrder.indexOf(a.id) - projectOrder.indexOf(b.id))
@@ -230,6 +230,44 @@ export function HirePage() {
         </div>
       </section>
       <Next items={[['/work/futuredev', 'A live client build', 'WhatsApp tickets for a property manager.'], ['/system', 'The system', 'How I run my own business.']]} />
+    </>
+  )
+}
+
+export function FilmPage() {
+  const [hero, ...rest] = film.films
+  return (
+    <>
+      <PageHead hue="gold" crumbs={[[null, 'Film']]} eyebrow="Film · raw proof" title={film.title} lead={film.lead} />
+      <section style={{ paddingTop: 8 }}>
+        <div className="wrap">
+          <figure className="reel-hero reveal in">
+            <video controls preload="metadata" poster={hero.poster} src={hero.src} playsInline />
+          </figure>
+          <div className="reel-cap">
+            <div className="eyebrow">{hero.tag}</div>
+            <h3 className="serif" style={{ fontSize: 26, margin: '6px 0' }}>{hero.title}</h3>
+            <p>{hero.line}</p>
+          </div>
+          <div className="film-grid">
+            {rest.map((f) => (
+              <article className="film-card reveal" key={f.id}>
+                <div className={'film-player' + (f.id === 'voice-agent' ? ' tall' : '')}>
+                  <video controls preload="none" poster={f.poster} src={f.src} playsInline />
+                </div>
+                <div className="reel-cap">
+                  <div className="eyebrow">{f.tag}</div>
+                  <h3 className="serif">{f.title}</h3>
+                  <p>{f.line}</p>
+                  <ul>{f.points.map((pt) => <li key={pt}>{pt}</li>)}</ul>
+                </div>
+              </article>
+            ))}
+          </div>
+          <p className="pnote" style={{ marginTop: 28 }}>Every clip here is my own footage of my own builds. Nothing staged, nothing licensed from anyone else.</p>
+        </div>
+      </section>
+      <Next items={[['/work/aios', 'The systems behind the films', 'AIOS: the operating system I run my business on.'], ['/system', 'The numbers', '100 workflows registered, 3,800+ events logged.'], ['/hire', 'Work with me', 'Want your own build session on camera?']] } />
     </>
   )
 }

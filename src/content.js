@@ -273,6 +273,63 @@ export const goals = {
   ],
 }
 
+/* ---------- Film: real footage from real build sessions ----------
+   Every clip is my own raw footage, nothing staged. Files are in /public/film. */
+export const film = {
+  title: 'The nights, on tape.',
+  lead: 'Raw footage from real build sessions, cut into short films. No script, no stock: this is what the work actually looks like while it is being built.',
+  films: [
+    {
+      id: 'showreel',
+      tag: 'Showreel · 35s',
+      title: 'The reel',
+      line: 'One pass over everything on this page: the after-hours sessions, the OCR engine build, and a live voice-agent call.',
+      src: '/film/film-showreel.mp4',
+      poster: '/film/film-showreel.jpg',
+      points: [
+        'Cut from four source clips totalling about 24 minutes of raw footage.',
+        'Graded, cut and sound-designed from the original takes; keyboard and ping effects from a licensed sound library.',
+      ],
+    },
+    {
+      id: 'locked-in',
+      tag: 'After hours · 74s',
+      title: 'Locked in',
+      line: 'A night build session in Pretoria, clock in frame: 22:26 to 22:46, cut into 74 seconds.',
+      src: '/film/film-locked-in.mp4',
+      poster: '/film/film-locked-in.jpg',
+      points: [
+        'Two long takes (10 and 13 minutes) filmed on a phone propped next to the laptop, unscripted.',
+        'The footage sat in my camera roll until I cut it into this: the actual texture of the work.',
+      ],
+    },
+    {
+      id: 'voice-agent',
+      tag: 'Voice agent · live demo · 2:28',
+      title: 'AI receptionist, full call',
+      line: 'A complete inbound call handled end to end by the voice agent I built for a prospect in legal services, on the xAI API.',
+      src: '/film/film-voice-agent.mp4',
+      poster: '/film/film-voice-agent.jpg',
+      points: [
+        'The agent answers, takes the matter type, name, preferred date, contact details and fee expectation, then offers a warm transfer.',
+        'This was a prospect demo, not a signed client build; the film is the full take so you can judge the handling yourself.',
+      ],
+    },
+    {
+      id: 'ocr-build',
+      tag: 'Build proof · 18s',
+      title: 'The OCR engine',
+      line: 'Handheld capture of the n8n canvas: the OCR-ENGINE (Image to Text) workflow that turns homework photos into text.',
+      src: '/film/film-ocr-build.mp4',
+      poster: '/film/film-ocr-build.jpg',
+      points: [
+        'Part of a school automation stack: WhatsApp in, OCR out, records into a database.',
+        'Filmed in one take on my laptop; the nodes on screen do the talking.',
+      ],
+    },
+  ],
+}
+
 /* ======================================================================
    v3: facts collected 2 Dec 2026 from my own systems (Supabase registry, ops log,
    content table) and my public Patterniaq site. Counts are aggregates only:

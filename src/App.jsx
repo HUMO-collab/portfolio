@@ -2,12 +2,13 @@ import { useState } from 'react'
 import { CloneController, CloneCanvas } from './CloneStage'
 import { Link, useLoc, useScrollOnNav } from './router'
 import { useReveal, useScrollFx, useSpotlight, CountUp, Words, Head } from './ui'
-import { ProjectPage, StoryPage, GoalsPage, WritingPage, SystemPage, HirePage, NotFound, orderedProjects } from './pages'
-import { contact, hero, ticker, why, journey, skills, soft, nowCards, manifesto, receipts, offer, goals, posts, facts } from './content'
+import { ProjectPage, StoryPage, GoalsPage, WritingPage, SystemPage, HirePage, FilmPage, NotFound, orderedProjects } from './pages'
+import { contact, hero, ticker, why, journey, skills, soft, nowCards, manifesto, receipts, offer, goals, posts, facts, film } from './content'
 
 const NAV = [
   ['/story', 'Story'],
   ['/#work', 'Work'],
+  ['/film', 'Film'],
   ['/system', 'System'],
   ['/writing', 'Writing'],
   ['/goals', 'Goals'],
@@ -49,7 +50,7 @@ function Shell({ children }) {
             <p>© 2026 Lehumo Manala · Pretoria, South Africa</p>
           </div>
           <div className="foot-links">
-            <Link to="/story">Story</Link><Link to="/system">System</Link><Link to="/writing">Writing</Link><Link to="/goals">Goals</Link><Link to="/hire">Work with me</Link>
+            <Link to="/story">Story</Link><Link to="/system">System</Link><Link to="/film">Film</Link><Link to="/writing">Writing</Link><Link to="/goals">Goals</Link><Link to="/hire">Work with me</Link>
             <a href={contact.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
             <a href={contact.github} target="_blank" rel="noreferrer">GitHub</a>
             <a href={facts.company} target="_blank" rel="noreferrer">Patterniaq</a>
@@ -191,6 +192,19 @@ function Home() {
         </div>
       </section>
 
+      <section id="reel" data-clone="On film" data-hue="gold" data-tag="REEL" data-turn="24">
+        <div className="wrap">
+          <Head eyebrow="On film" title="The work, on tape." lead="Raw footage from real build sessions, cut into short films. The reel runs 35 seconds; the full takes live on the film page." />
+          <figure className="reel-hero reveal">
+            <video controls preload="none" poster={film.films[0].poster} src={film.films[0].src} playsInline />
+          </figure>
+          <div className="reel-cap center" style={{ maxWidth: 640, margin: '18px auto 0' }}>
+            <p style={{ color: 'var(--mute)', fontSize: 15 }}>{film.films[0].line}</p>
+            <p style={{ marginTop: 14 }}><Link className="now-cta" to="/film">Watch the full takes →</Link></p>
+          </div>
+        </div>
+      </section>
+
       <section id="writing" data-clone="Writing" data-hue="gold" data-tag="POST" data-turn="20">
         <div className="wrap">
           <Head eyebrow="Writing" title="The build log, in public." lead="Latest from LinkedIn. Each post opens there." />
@@ -298,6 +312,7 @@ function Route({ path }) {
   if (path === '/goals') return <GoalsPage />
   if (path === '/writing') return <WritingPage />
   if (path === '/system') return <SystemPage />
+  if (path === '/film') return <FilmPage />
   if (path === '/hire') return <HirePage />
   const m = /^\/work\/([a-z0-9-]+)$/.exec(path)
   if (m) return <ProjectPage id={m[1]} />

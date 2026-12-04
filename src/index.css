@@ -357,6 +357,22 @@ a.goal:hover h3 { color: var(--hue, var(--amber)); }
 .goal-list { list-style: none; padding: 0; }
 .goal-list > li { list-style: none; }
 
+/* ---------- film / reel ---------- */
+.reel-hero { margin: 0; border: 1px solid var(--line); border-radius: 22px; overflow: hidden; background: #000; box-shadow: var(--shadow); }
+.reel-hero video { display: block; width: 100%; aspect-ratio: 16/9; background: #000; }
+.reel-cap p { color: var(--mute); font-size: 15.5px; }
+.reel-cap ul { list-style: none; display: grid; gap: 8px; padding: 0; margin-top: 12px; }
+.reel-cap li { position: relative; padding-left: 20px; font-size: 14px; color: var(--mute); }
+.reel-cap li::before { content: ''; position: absolute; left: 0; top: .6em; width: 8px; height: 8px; border-radius: 2px; background: linear-gradient(135deg, var(--gold), var(--ember)); }
+.film-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 44px; }
+@media (max-width: 860px) { .film-grid { grid-template-columns: 1fr; } }
+.film-card { border: 1px solid var(--line); border-radius: 22px; background: var(--bg2); overflow: hidden; }
+.film-player { background: #000; }
+.film-player video { display: block; width: 100%; aspect-ratio: 16/9; background: #000; }
+.film-player.tall video { aspect-ratio: 9/16; max-height: 640px; width: auto; max-width: 100%; margin: 0 auto; }
+.film-card .reel-cap { padding: 18px 20px 22px; }
+.film-card .reel-cap h3 { font-size: 22px; margin: 6px 0 8px; }
+
 /* footer */
 .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; align-items: flex-start; }
 .foot p { margin: 6px 0 0; }
