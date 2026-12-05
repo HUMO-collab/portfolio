@@ -281,7 +281,7 @@ export const film = {
   films: [
     {
       id: 'showreel',
-      tag: 'Showreel · 34s',
+      tag: 'Showreel · 35s',
       title: 'The reel',
       line: 'One pass over everything on this page: the after-hours sessions, the OCR engine build, and a live voice-agent call.',
       src: 'https://humo-films.vercel.app/film/film-showreel.mp4',
@@ -293,9 +293,9 @@ export const film = {
     },
     {
       id: 'locked-in',
-      tag: 'After hours · 50s',
+      tag: 'After hours · 74s',
       title: 'Locked in',
-      line: 'A night build session in Pretoria, clock in frame, cut into 50 seconds.',
+      line: 'A night build session in Pretoria, clock in frame, cut into 74 seconds.',
       src: 'https://humo-films.vercel.app/film/film-locked-in.mp4',
       poster: 'https://humo-films.vercel.app/film/film-locked-in.jpg',
       points: [
