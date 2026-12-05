@@ -309,7 +309,7 @@ export const film = {
       title: 'AI receptionist, full call',
       line: 'A complete inbound call handled end to end by the voice agent I built for a prospect in legal services, on the xAI API.',
       src: 'https://humo-films.vercel.app/film/film-voice-agent.mp4',
-      poster: 'https://humo-films.vercel.app/film/film-voice-agent.jpg',
+      poster: '/film-voice-agent-upright.svg',
       points: [
         'The agent answers, takes the matter type, name, preferred date, contact details and fee expectation, then offers a warm transfer.',
         'This was a prospect demo, not a signed client build; the film is the full take so you can judge the handling yourself.',
