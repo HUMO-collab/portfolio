@@ -179,18 +179,32 @@ export const projects = [
     stack: ['Python', 'COM automation', 'SOLIDWORKS'],
   },
   {
-    id: 'sites',
-    tag: 'Web · e-commerce & brand',
-    title: 'FootFusionWear storefront and Levarto 3D site',
-    line: 'Brand sites, tuned until they were measurably right. The reseller years, productised.',
+    id: 'footfusion',
+    tag: 'My own brand · e-commerce',
+    title: 'FootFusionWear',
+    line: 'My sneaker reselling brand, built from years of selling into a live storefront with WhatsApp enquiries.',
     points: [
-      'FootFusionWear (live): found and fixed a mobile-menu bug caused by backdrop-filter, and a stray config that was silently disabling redirects and security headers.',
+      'Selling since primary school — candy, affiliate links, reselling. FootFusionWear is those years turned into a brand.',
+      'Live storefront: sneaker drops, collections and care guides, with a WhatsApp enquiry flow.',
+      'Found and fixed a mobile-menu bug caused by backdrop-filter, and a stray config that was silently disabling redirects and security headers.',
       'Image weight cut 3.94 MB to 1.16 MB; 8-page audit, 61 links, 0 problems.',
+    ],
+    imgs: [
+      { src: 'https://humo-films.vercel.app/brand/v1/ff-home.jpg', alt: 'FootFusionWear storefront hero', cap: 'footfusionwear.vercel.app', shape: 'wide' },
+      { src: 'https://humo-films.vercel.app/brand/v1/ff-collections.jpg', alt: 'FootFusionWear drops and collections', cap: 'Store collections — accessories and cleaning kits coming soon', shape: 'wide' },
+    ],
+    stack: ['Next.js', 'Tailwind', 'WhatsApp Business'],
+    link: 'https://footfusionwear.vercel.app',
+  },
+  {
+    id: 'sites',
+    tag: 'Web · 3D brand site',
+    title: 'Levarto 3D site',
+    line: 'A cinematic 3D site (Next.js, Three.js, GSAP) with 3 production automation workflows behind it.',
+    points: [
       'Levarto: cinematic 3D site (Next.js, Three.js, GSAP) with 3 production automation workflows behind it.',
     ],
-    imgs: [{ src: '/ff-pack.jpg', alt: 'FootFusionWear packaging concept sheet', cap: 'FootFusionWear packaging concept', shape: 'wide' }],
     stack: ['Next.js', 'Three.js', 'GSAP', 'Tailwind'],
-    link: 'https://footfusionwear.vercel.app',
   },
 ]
 
@@ -244,7 +258,7 @@ export const receipts = [
   { src: '/build-n8n.jpg', alt: 'An n8n workflow canvas', cap: 'n8n workflows' },
   { src: '/build-terminal.jpg', alt: 'Terminal running Claude Code', cap: 'Claude Code sessions' },
   { src: '/li-cover.jpg', alt: 'LinkedIn cover design', cap: 'LinkedIn build log' },
-  { src: '/ff-pack.jpg', alt: 'FootFusion creative pack', cap: 'Creative packs' },
+  { src: 'https://humo-films.vercel.app/brand/v1/ff-home.jpg', alt: 'FootFusionWear storefront', cap: 'FootFusionWear' },
   { src: '/li-delivery.jpg', alt: 'LinkedIn delivery system', cap: 'Delivery system' },
 ]
 
