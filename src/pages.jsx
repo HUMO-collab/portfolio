@@ -2,7 +2,7 @@ import { Link } from './router'
 import { Head } from './ui'
 import { contact, journey, projects, goals, manifesto, posts, services, systemStats, systemMore, liveClient, facts, asOf, process as steps, skills, ticker, film } from './content'
 
-const projectOrder = ['futuredev', 'aios', 'linkedin', 'sites', 'mcad', 'research', 'invest']
+const projectOrder = ['futuredev', 'footfusion', 'aios', 'linkedin', 'sites', 'mcad', 'research', 'invest']
 export const orderedProjects = [...projects].sort((a, b) => projectOrder.indexOf(a.id) - projectOrder.indexOf(b.id))
 
 function PageHead({ crumbs = [], eyebrow, title, lead, hue = 'ember' }) {
@@ -264,7 +264,7 @@ export function FilmPage() {
               </article>
             ))}
           </div>
-          <p className="pnote" style={{ marginTop: 28 }}>Every clip here is my own footage of my own builds. Nothing staged, nothing licensed from anyone else.</p>
+          <p className="pnote" style={{ marginTop: 28 }}>Every clip here is my own footage of my own builds. The sound design includes licensed effects.</p>
         </div>
       </section>
       <Next items={[['/work/aios', 'The systems behind the films', 'AIOS: the operating system I run my business on.'], ['/system', 'The numbers', '100 workflows registered, 3,800+ events logged.'], ['/hire', 'Work with me', 'Want your own build session on camera?']] } />
