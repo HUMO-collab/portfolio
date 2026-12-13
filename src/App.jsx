@@ -24,7 +24,7 @@ const ORBIT = [
   ['r', '/goals', 'Goals', 'Written down, public'],
 ]
 
-const whyTo = ['/work/research', '/work/aios', '/story#j0', '/work/sites']
+const whyTo = ['/work/research', '/work/aios', '/story#j0', '/hire']
 
 function Shell({ children }) {
   const [open, setOpen] = useState(false)
@@ -168,7 +168,7 @@ function Home() {
 
       <section id="work">
         <div className="wrap">
-          <Head eyebrow="Selected work" title="The work behind the story." lead="Client delivery, internal systems and experiments, including what did not work. Each card has its own page." />
+          <Head eyebrow="Selected work" title="The problems behind the work." lead="Client delivery, my own business and experiments: what I built, why it mattered and what the evidence shows." />
           <div className="wgrid">
             {orderedProjects.map((p, pi) => (
               <Link className="wcard spot reveal" to={'/work/' + p.id} key={p.id} style={{ '--d': (pi % 3) * 0.07 + 's' }} data-clone={p.title} data-hue="teal" data-tag={'P' + (pi + 1)} data-turn={40 - pi * 13}>
@@ -223,6 +223,7 @@ function Home() {
             <div className="offer-copy">
               <div className="eyebrow">{offer.tag}</div>
               <h2 className="sec">{offer.title}</h2>
+              {offer.lead ? <p className="lead" style={{ marginBottom: 18 }}>{offer.lead}</p> : null}
               <ul>{offer.points.map((p) => <li key={p}>{p}</li>)}</ul>
               <Link className="btn primary shine" to="/hire">See how we would work →</Link>
             </div>
@@ -233,7 +234,7 @@ function Home() {
 
       <section id="why" data-clone="Why me" data-hue="ember" data-tag="WHY" data-turn="22">
         <div className="wrap">
-          <Head eyebrow="How I work" title="Build with care. Prove what works." lead="My engineering training shows up in how I diagnose, test and hand over software." />
+          <Head eyebrow="How I work" title="Understand the business. Prove what works." lead="I bring sales experience, engineering discipline and practical delivery to each problem." />
           <div className="grid g2">
             {why.map((w, i) => (
               <Link className="card spot reveal" to={whyTo[i]} key={w.t} style={{ '--d': (i % 2) * 0.1 + 's' }}>
@@ -249,7 +250,7 @@ function Home() {
 
       <section id="skills" style={{ background: 'var(--bg2)' }} data-clone="Skills" data-hue="ember" data-tag="SKL" data-turn="-24">
         <div className="wrap">
-          <Head eyebrow="Capabilities" title="Tools I use, and the habits that make them useful." />
+          <Head eyebrow="Capabilities" title="The capabilities behind the work." />
           <div className="grid g3" style={{ marginBottom: 28 }}>
             {skills.map((s, i) => (
               <Link className="card spot reveal" to="/system#stack" key={s.g} style={{ '--d': (i % 3) * 0.08 + 's' }}>
@@ -291,8 +292,8 @@ function Home() {
           <div className="contact-box reveal">
             <div className="glow" style={{ width: 380, height: 380, background: '#ff6a1f', top: -180, left: '35%', opacity: 0.25 }} />
             <div className="eyebrow" style={{ position: 'relative' }}>Connect from anywhere</div>
-            <h2 className="sec" style={{ position: 'relative' }}>Got a process that eats your week?</h2>
-            <p className="lead" style={{ position: 'relative' }}>Based in South Africa and open to remote work. Tell me where the time goes and what a useful outcome would look like.</p>
+            <h2 className="sec" style={{ position: 'relative' }}>Where is your business getting stuck?</h2>
+            <p className="lead" style={{ position: 'relative' }}>Based in South Africa and open to remote work. Tell me where enquiries, time or opportunities are slipping, and what a useful outcome would look like.</p>
             <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', position: 'relative' }}>
               <a className="btn primary shine" href={'mailto:' + contact.email}>Email me</a>
               <a className="btn" href={facts.whatsapp} target="_blank" rel="noreferrer">WhatsApp</a>

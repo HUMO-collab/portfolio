@@ -10,8 +10,8 @@ export const contact = {
 
 export const hero = {
   kicker: 'Pretoria, South Africa · open to remote collaboration',
-  title: ['From the shop floor', 'to systems that', 'keep working.'],
-  sub: 'I’m Lehumo “Humo” Manala, 21: a metallurgical engineering student and the founder of Patterniaq. I build AI and automation systems that answer every enquiry in under 60 seconds and keep running after I hand them over.',
+  title: ['Find the bottleneck.', 'Build the system.', 'Create lasting value.'],
+  sub: 'I’m Lehumo “Humo” Manala, founder of Pattern-AI-Q. AI-native and a consultant first: I diagnose where a business is losing enquiries, time and value, then build the systems that deliver the outcome.',
   stats: [
     { n: '100', l: 'workflows registered, 51 live', to: '/system#workflows' },
     { n: '3800+', l: 'ops events logged since July', to: '/system#events' },
@@ -21,14 +21,14 @@ export const hero = {
 }
 
 export const ticker = [
-  'n8n', 'Supabase', 'WhatsApp API', 'Claude API', 'Agent Reach', 'Next.js', 'Three.js', 'Python',
-  'Telegram bots', 'LinkedIn API', 'Airtable', 'SOLIDWORKS', 'Vercel', 'Remotion', 'PostgreSQL',
+  'Business diagnosis', 'Lead follow-up', 'Revenue opportunities', 'Operations', 'Client experience',
+  'AI & automation', 'Practical delivery', 'Measurement', 'Handover',
 ]
 
 export const why = [
   {
     t: 'Engineer-grade verification',
-    d: 'I trained as a metallurgist: you do not claim a result you have not measured. I re-derive from source, test against a known-broken build first, and report failures plainly. When my own trading research failed a significance test, I killed it and wrote down why.',
+    d: 'My metallurgical engineering studies taught me not to claim a result I have not measured. I re-derive from source, test against a known-broken build first, and report failures plainly. When my own trading research failed a significance test, I killed it and wrote down why.',
   },
   {
     t: 'I hand over running systems',
@@ -40,7 +40,7 @@ export const why = [
   },
   {
     t: 'I show up with a diagnosis',
-    d: 'On a live carpet-retailer site I measured mobile Lighthouse 34/100, 9.0 s LCP and ~18-30 MB per visit before proposing anything. You get numbers, then a plan.',
+    d: 'I start with the business problem: where enquiries, time or information get stuck. Then I work out what is worth fixing before recommending a system.',
   },
 ]
 
@@ -144,7 +144,7 @@ export const projects = [
     id: 'futuredev',
     tag: 'Client system · property maintenance',
     title: 'FutureDev maintenance dashboard + WhatsApp bot',
-    line: 'Live ticketing dashboard for a property-management client, fed by a WhatsApp bot.',
+    line: 'A live maintenance system that turns tenant WhatsApp requests into tracked work for a property-management client.',
     points: [
       'Dashboard live since July 2026 (Next.js, Supabase with row-level security, Vercel).',
       'Migrated 26 open tickets from their old tool, verified 26/26 field-exact, with a live UI check.',
@@ -157,7 +157,7 @@ export const projects = [
     id: 'aios',
     tag: 'My own business · operating system',
     title: 'Patterniaq AIOS',
-    line: 'The system that runs my agency so I do not have to.',
+    line: 'My internal system captures enquiries, alerts me to leads and flags workflow failures.',
     points: [
       '6 core n8n workflows: lead intake, onboarding, daily revenue brief, pipeline commands over Telegram.',
       'Lead goes from form to database to Telegram alert automatically; a nightly sweep flags failures and drift.',
@@ -200,7 +200,7 @@ export const projects = [
     id: 'sites',
     tag: 'Web · 3D brand site',
     title: 'Levarto 3D site',
-    line: 'A cinematic 3D site (Next.js, Three.js, GSAP) with 3 production automation workflows behind it.',
+    line: 'A brand website supported by three automation workflows.',
     points: [
       'Levarto: cinematic 3D site (Next.js, Three.js, GSAP) with 3 production automation workflows behind it.',
     ],
@@ -238,19 +238,20 @@ export const process = [
 
 /* ---------- v2: "where to find me" layer (every item is a real link or a stated fact) ---------- */
 export const nowCards = [
-  { tag: 'Company', t: 'Patterniaq', d: 'My AI automation company. Right now I am sending Loom walkthroughs to local businesses and building client automations.', href: 'https://www.pattern-ai-q.com', cta: 'pattern-ai-q.com' },
+  { tag: 'Company', t: 'Patterniaq', d: 'My company helps businesses identify bottlenecks and build practical AI and automation systems around them.', href: 'https://www.pattern-ai-q.com', cta: 'pattern-ai-q.com' },
   { tag: 'This site', t: 'A scroll-driven 3D clone of me', d: 'The figure beside the page changes its tag as you scroll. Built end to end with Claude and Higgsfield.', href: '/system#site', cta: 'How it was made' },
   { tag: 'Public build log', t: 'LinkedIn', d: 'Sharing the founder-while-at-varsity journey and what each build taught me.', href: contact.linkedin, cta: 'Follow along' },
   { tag: 'Code', t: 'GitHub', d: 'The repos behind the work on this page, including this site.', href: contact.github, cta: 'See the repos' },
 ]
 
 export const manifesto = {
-  title: 'I did not start as a developer.',
-  lead: 'I started by selling sweets at school. Everything since has been the same habit: notice the gap, learn what is missing, build the thing.',
+  title: 'I started by selling. Now I solve business problems with systems.',
+  lead: 'From selling sweets at school to running an automation business, the habit has stayed the same: understand what people need, find the gap and make something useful.',
   beats: [
     { k: 'Not from a tech background', v: 'I study metallurgical engineering at Tshwane University of Technology. Software is something I chose to learn.' },
     { k: 'Taught by building', v: 'I set up my own VPS from YouTube tutorials, then built my own agent. Patterniaq came from that.' },
     { k: 'Measured, not claimed', v: 'Engineering taught me to report what the evidence shows, including when my own ideas failed.' },
+    { k: 'Outcomes, not AI tools', v: 'A business does not buy AI tools. It buys outcomes: systems that bring value and keep working. That is what I deliver as an AI transformation partner.' },
   ],
 }
 
@@ -264,8 +265,9 @@ export const receipts = [
 
 export const offer = {
   tag: 'Work with me',
-  title: 'Find the loop your team repeats by hand. Replace it with something that runs.',
-  points: ['Diagnose first: I measure the manual work before proposing anything.', 'Build small: one workflow live in days, not a big-bang project.', 'Hand over running: alerts, a backup, a test, and a note on what breaks.'],
+  title: 'Find where business gets stuck. Build what moves it forward.',
+  lead: 'You are not buying AI tools. You are buying outcomes: systems that bring value to how the business runs.',
+  points: ['Diagnose first: understand where leads, time or opportunities are slipping.', 'Design for value: agree what to fix and how a useful outcome will be measured.', 'Build and hand over: test the system, set up monitoring and document what matters.'],
   cta: 'Start a conversation',
 }
 
@@ -274,7 +276,7 @@ export const goals = {
   title: 'Where I am going, written down.',
   lead: 'A public log of what I am aiming at and why, in the spirit of writing it down so I can be held to it. I update it as things change.',
   items: [
-    { when: 'Now', t: 'Land the first paying Patterniaq clients', d: 'One local business at a time, starting with a Loom walkthrough of exactly what I would automate for them.', status: 'In progress', to: '/hire' },
+    { when: 'Now', t: 'Grow Patterniaq’s client base', d: 'Grow as an AI transformation partner for owner-led businesses, starting with a clear diagnosis and a practical plan.', status: 'In progress', to: '/hire' },
     { when: 'Now', t: 'Build in public, every week', d: 'Share the real journey: wins, mistakes and what each build taught me, on LinkedIn.', status: 'In progress', to: '/writing' },
     { when: '2026 to 2028', t: 'Finish my metallurgical engineering degree', d: 'Second year at Tshwane University of Technology. Sleep, gym and a 60%+ grade target keep the rest of the plan standing.', status: 'In progress', to: '/story#j5' },
     { when: 'Next', t: 'Build my own systems for markets, with evidence first', d: 'Nothing gets money until it passes a written evidence bar. Ten of my own trading ideas have already died at that gate, which is the point of having one.', status: 'Researching', to: '/work/invest' },
@@ -384,8 +386,8 @@ export const posts = [
 ]
 
 export const services = [
-  { t: 'The AI Follow-Up System', d: 'Every enquiry on WhatsApp, email, SMS and web forms answered in under 60 seconds, followed up for 7 days, logged and tracked. Where most clients start.', u: 'https://www.pattern-ai-q.com/follow-up-system' },
-  { t: 'The Blueprint', d: 'A paid diagnostic: your workflow mapped, the highest-return fixes ranked, and a fixed-price plan for what to build next.', u: 'https://www.pattern-ai-q.com/blueprint' },
+  { t: 'The AI Follow-Up System', d: 'A system designed to capture enquiries, support timely follow-up and keep conversations visible. Channels, response targets and follow-up are agreed for each business.', u: 'https://www.pattern-ai-q.com/follow-up-system' },
+  { t: 'The Blueprint', d: 'A paid diagnostic: map your workflow, identify the most promising fixes and agree a plan for what to build next.', u: 'https://www.pattern-ai-q.com/blueprint' },
   { t: 'AI Admin Stack', d: 'Back-office automation: bookings, proposals, invoicing, post-meeting summaries and weekly reporting.', u: 'https://www.pattern-ai-q.com/ai-admin-stack' },
   { t: 'AIOS', d: 'A custom operating system around the whole operation: one source of truth, automations across teams and a live dashboard. Scoped on a discovery call.', u: 'https://www.pattern-ai-q.com/aios' },
 ]

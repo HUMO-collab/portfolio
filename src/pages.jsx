@@ -174,7 +174,7 @@ export function SystemPage() {
           <div className="sys-sub" id="client">
             <div className="eyebrow">A live client system</div>
             <h2 className="sec">WhatsApp maintenance tickets for a property manager.</h2>
-            <p className="lead">In production since July 2026 and on retainer since. Every tenant message becomes a tracked ticket, emergencies are pinned first, and contractors see only their own job.</p>
+            <p className="lead">In production since July 2026. Tenant maintenance requests are tracked as tickets, with emergency escalation and contractor-specific access.</p>
             <div className="facts">{liveClient.map((f) => <div className="fact" key={f.v}><div className="fk">{f.k}</div><div className="fv">{f.v}</div></div>)}</div>
             <p><Link className="now-cta" to="/work/futuredev">Read the full case →</Link></p>
           </div>
@@ -202,7 +202,7 @@ export function SystemPage() {
 export function HirePage() {
   return (
     <>
-      <PageHead crumbs={[[null, 'Work with me']]} eyebrow="Work with me" title="Find the loop your team repeats by hand. Replace it with something that runs." lead="I diagnose like a consultant and build like an engineer. Fixed-price systems on infrastructure you own, with 30 days of support after go-live." />
+      <PageHead crumbs={[[null, 'Work with me']]} eyebrow="Work with me" title="Find where business gets stuck. Build what moves it forward." lead="I work with you to understand the bottleneck, identify a useful outcome and deliver a practical system. Scope, infrastructure and support are agreed for each engagement." />
       <section style={{ paddingTop: 8 }}>
         <div className="wrap">
           <div className="next-grid">
@@ -218,8 +218,8 @@ export function HirePage() {
             </div>
           </div>
           <div className="contact-box" style={{ marginTop: 48 }}>
-            <h2 className="sec">Tell me where the time goes.</h2>
-            <p className="lead">Share the process that eats your week and what a useful outcome would look like. I review every brief myself.</p>
+            <h2 className="sec">Tell me where the business is getting stuck.</h2>
+            <p className="lead">Share where enquiries, time or opportunities are slipping and what a useful outcome would look like. I review every brief myself.</p>
             <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
               <a className="btn primary shine" href={'mailto:' + contact.email + '?subject=Patterniaq%20enquiry'}>Email me</a>
               <a className="btn" href={facts.whatsapp} target="_blank" rel="noreferrer">WhatsApp</a>
