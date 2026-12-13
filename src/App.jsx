@@ -7,6 +7,7 @@ import { ProjectPage, StoryPage, GoalsPage, WritingPage, SystemPage, HirePage, F
 import { contact, hero, ticker, why, journey, skills, soft, nowCards, manifesto, receipts, offer, goals, posts, facts, film } from './content'
 
 const NAV = [
+  ['/#outcomes', 'Outcomes'],
   ['/story', 'Story'],
   ['/#work', 'Work'],
   ['/film', 'Film'],
@@ -100,6 +101,7 @@ function Home() {
             <p className="lead fade-up" style={{ margin: '0 auto 26px', '--d': '0.9s' }}>{hero.sub}</p>
             <div className="fade-up" style={{ display: 'flex', gap: 12, flexWrap: 'wrap', justifyContent: 'center', '--d': '1.05s' }}>
               <Link className="btn primary shine" to="/hire">Work with me →</Link>
+              <Link className="btn" to="/#outcomes">See the system in motion ↓</Link>
               <Link className="btn" to="/story">Read my story</Link>
               <a className="btn" href={contact.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
             </div>
@@ -117,6 +119,12 @@ function Home() {
       <div className="ticker" aria-hidden="true">
         <div className="track">{[...ticker, ...ticker].map((t, i) => <span key={i}>{t}<i /></span>)}</div>
       </div>
+
+      <section id="outcomes" data-clone="Outcomes, not tools" data-hue="gold" data-tag="VALUE" data-turn="12">
+        <div className="wrap">
+          <OutcomesFilm />
+        </div>
+      </section>
 
       <section id="now" data-clone="What I am up to" data-hue="teal" data-tag="NOW" data-turn="-16">
         <div className="wrap">
@@ -149,7 +157,6 @@ function Home() {
               </Link>
             ))}
           </div>
-          <OutcomesFilm />
         </div>
       </section>
 

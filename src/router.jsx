@@ -1,7 +1,11 @@
 import { useEffect, useState } from 'react'
 
 export function navigate(to) {
+  const previous = location.pathname + location.hash
   history.pushState({}, '', to)
+  if (previous === location.pathname + location.hash && location.hash) {
+    document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ behavior: 'auto', block: 'start' })
+  }
   window.dispatchEvent(new Event('app:nav'))
 }
 
