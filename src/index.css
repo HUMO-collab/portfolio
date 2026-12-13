@@ -431,3 +431,16 @@ a.goal:hover h3 { color: var(--hue, var(--amber)); }
   .orbit-l .chip-link:nth-child(3) { order: 5; } .orbit-r .chip-link:nth-child(3) { order: 6; }
 }
 h1.sec { font-family: 'Fraunces', Georgia, serif; font-weight: 600; letter-spacing: -0.02em; line-height: 1.08; margin: 10px 0 14px; }
+
+/* Motion graphic: intentionally opt-in so video data is not loaded on initial page view. */
+.outcomes-film { margin-top: 42px; padding: clamp(24px, 4vw, 42px); }
+.outcomes-film h3 { font-size: clamp(26px, 3.8vw, 40px); margin: 12px 0; }
+.outcomes-film > p { max-width: 720px; color: var(--mute); }
+.outcomes-film .outcomes-note { font-size: 14px; margin: 10px 0 20px; }
+.outcomes-film video { width: 100%; max-width: 960px; display: block; margin-top: 20px; border-radius: 16px; background: var(--bg); }
+.outcomes-film button:disabled { opacity: .7; cursor: wait; }
+
+.outcomes-description { margin: 0 0 20px; color: var(--mute); max-width: 720px; font-size: 14px; }
+.outcomes-description summary { cursor: pointer; color: var(--text); }
+.outcomes-description p { margin-top: 10px; }
+.outcomes-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }

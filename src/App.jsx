@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { CloneController, CloneCanvas } from './CloneStage'
+import OutcomesFilm from './OutcomesFilm'
 import { Link, useLoc, useScrollOnNav } from './router'
 import { useReveal, useScrollFx, useSpotlight, CountUp, Words, Head } from './ui'
 import { ProjectPage, StoryPage, GoalsPage, WritingPage, SystemPage, HirePage, FilmPage, NotFound, orderedProjects } from './pages'
@@ -148,6 +149,7 @@ function Home() {
               </Link>
             ))}
           </div>
+          <OutcomesFilm />
         </div>
       </section>
 
